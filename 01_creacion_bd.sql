@@ -3,6 +3,7 @@
    TODO MENOS GIT/GITHUB
    SQL Server / SQL Server Express
    ========================================================= */
+   -- Cambio realizado en la rama feature/tablas
 
 ------------------------------------------------------------
 -- BLOQUE 0: CREACIÓN / SELECCIÓN DE LA BASE DE DATOS
